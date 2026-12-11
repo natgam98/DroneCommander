@@ -19,3 +19,4 @@ Render pipeline: URP 17.3.0. Input: Input System 1.20.1. Packages are listed in 
 - Do not commit `Library/`, `Temp/`, `Obj/`, `Build/`, `Logs/` or `UserSettings/`. These are already in `.gitignore`.
 - Unity changes `.asset` files in `ProjectSettings/` and `Assets/Settings/` when it upgrades or re-saves them. Explain these changes to the user before committing them; don't commit them without comment.
 - Keep the project unlinked from Unity Cloud; don't commit `cloudProjectId` or `organizationId`. The repo may become public.
+- Never push main or any branch other than release to the public remote; public only receives release commits and v* tags.

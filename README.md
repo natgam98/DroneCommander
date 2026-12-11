@@ -6,7 +6,7 @@ DroneCommander is a Unity project with one drone in a square arena. An operator 
 
 
 
-https://github.com/user-attachments/assets/9536e547-08ea-4ba0-bf68-dd7cc8474f31
+https://github.com/user-attachments/assets/f52ba393-39be-4665-9d46-5f9b024c07c8
 
 
 
